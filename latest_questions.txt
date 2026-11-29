@@ -1,36 +1,36 @@
-Date: 28 Nov 2026
+Date: 29 Nov 2026
 
 ========================================
-GS-1 SOCIETY: Communalism, Regionalism and Secularism
+GS-1 SOCIETY: Population: Demographic Dividend, Ageing and Migration
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine the evolving role of decentralised digital platforms and algorithmic biases in reconfiguring the landscape of communal narratives, making them more pervasive and resistant to traditional counter-measures in a diverse society.
+Examine how evolving internal migration patterns, particularly reverse migration trends and increasing inter-state mobility, could impact India's ability to fully harness its demographic dividend. Discuss the policy adjustments required to mitigate skill mismatches and regional disparities arising from these shifts.
 
 Q2. (10 Marks | 150 words)
-What defines India's operational model of secularism, characterised by a 'principled distance', and how does this approach navigate the complexities of a multi-religious society to foster social cohesion rather than mere religious neutrality?
+Critically examine the social implications of an accelerating ageing population in India, extending beyond economic security to include inter-generational support structures, the evolving care economy, and the redefinition of family roles. What policy interventions are needed to foster an inclusive ageing society?
 
 Q3. (15 Marks | 250 words)
-Critically analyse how contemporary forms of regionalism, often fuelled by uneven development and assertion of distinct cultural identities, present both challenges to national integration and opportunities for strengthening India's federal structure and democratic pluralism. Discuss this with suitable examples from recent sociopolitical trends.
+Discuss the multi-dimensional consequences of the increasing feminization of internal migration in India, considering its social, economic, and gender-specific challenges on both source and destination regions. Illustrate with suitable examples how targeted interventions can empower migrant women and address their unique vulnerabilities.
 
 ========================================
-GS-4 ETHICS: Civil Services Values: Integrity, Impartiality and Empathy
+GS-4 ETHICS: Emotional Intelligence in Governance and Leadership
 ========================================
 
 Q4. (10 Marks | 150 words)
-Explain how upholding integrity, extending beyond mere legal compliance to include moral uprightness and transparency, forms the bedrock of public trust in civil administration and ensures accountability in governance.
+Explain the significance of self-regulation, a core component of emotional intelligence, in upholding objectivity and impartiality in public administration. How does an officer's ability to manage personal biases and emotional responses contribute to ethical decision-making in complex situations?
 
 Q5. (10 Marks | 150 words)
-How should a civil servant maintain impartiality in implementing welfare schemes or regulatory policies when confronted with intense lobbying from influential groups that might disadvantage a marginalised section of society? Examine the ethical dilemmas involved.
+How does fostering empathy as a leadership trait enable civil servants to build trust with diverse communities and design more inclusive public policies? Discuss the challenges in cultivating empathy within a bureaucratic framework and suggest strategies to overcome them.
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Aparna Sharma is the newly posted District Collector of Chandrapur, a district rich in mineral resources, particularly bauxite. The state government has fast-tracked a large-scale bauxite mining project, promising significant revenue generation and job creation for the region. However, the proposed mining lease area encompasses vast tracts of ancestral forest land that are home to the particularly vulnerable 'Dongaria Kondh' tribal community, who depend on these forests for their livelihood, cultural identity, and spiritual beliefs, and hold valid Forest Rights Act claims.
+IPS officer Anjali Sharma, Superintendent of Police in Krishna District, was recently posted with a mandate to improve law and order and tackle institutional corruption. Her initial successes in streamlining procedures earned her public appreciation. While investigating a minor extortion case, her team accidentally unearthed evidence pointing to a massive procurement scam within the State Police Department itself, implicating several high-ranking officers including her immediate superiors.
 
-Aparna receives a direct order from the Chief Secretary's office to expedite the land acquisition process and grant all necessary clearances for the mining project within a stringent timeline, citing the project's strategic economic importance. Simultaneously, she is faced with widespread protests and representations from the Dongaria Kondh community, supported by local activists, pleading for the protection of their ancestral lands and traditional way of life. The local MLA, who has significant business interests linked to the mining company, is also exerting considerable political pressure on her to comply with the state's directives, while a human rights commission has recently issued an advisory highlighting concerns about potential tribal displacement and loss of cultural heritage.
+Anjali is now faced with a grave ethical dilemma. The evidence, if exposed, could severely tarnish the image of the police force and lead to a major political crisis, given that a senior minister's office is also subtly pressing her to drop the investigation for the sake of 'departmental morale'. Her mentor, a retired police officer, advises her to proceed cautiously due to potential threats to her career and personal safety, while a junior colleague urges her to uphold justice at all costs.
 
-The tribal community faces potential displacement, irreversible loss of livelihood, and cultural disruption if the project proceeds without proper safeguards and consent. The state government stands to lose significant investment and political capital if the project is stalled, potentially impacting other development initiatives. Aparna's career and reputation are also on the line, as both strict compliance and outright defiance carry severe professional repercussions, impacting public trust and administrative efficacy simultaneously.
+Her decision will profoundly affect the public's trust in the police, the careers of many officers, the stability of the state government, and her own future. Both exposing the truth and suppressing it carry significant, far-reaching consequences.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-(b) What are the options available to Aparna Sharma? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Anjali Sharma? Evaluate each option with its merits and demerits. (100 words)
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
