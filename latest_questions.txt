@@ -1,35 +1,38 @@
-Date: 02 Dec 2026
+Date: 03 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Globalisation and Its Impact on Indian Society
+GS-1 SOCIETY: Social Movements and Civil Society in India
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the forces of globalisation, while often perceived as homogenising, have simultaneously fostered a dynamic cultural synthesis within Indian society, leading to the emergence of new hybrid identities and expressions.
+Examine how contemporary social movements in India have shifted their focus from purely material redistribution claims to rights-based identity assertion and environmental justice. How has this evolution altered the nature of engagement between civil society groups and the modern state apparatus?
 
 Q2. (10 Marks | 150 words)
-Critically examine how the globalised gig economy has reshaped the traditional employer-employee relationship in India, posing novel ethical and regulatory challenges concerning labour rights, social security, and fair remuneration for workers.
+To what extent can the resurgence of localized grassroots environmental movements in ecologically fragile zones be viewed as a structural critique of mainstream developmental models? Analyse the tensions that emerge when community preservation goals intersect with national infrastructure imperatives.
 
 Q3. (15 Marks | 250 words)
-Discuss how the pervasive influence of globalisation has created a paradox for women in rural India, simultaneously presenting avenues for economic empowerment through new market access and digital literacy, while also exacerbating existing vulnerabilities related to gendered labour migration, environmental degradation, and societal expectations.
+Critically analyse the complex socio-economic drivers underpinning left-wing extremism in tribal heartlands while evaluating the efficacy of state-led developmental interventions. Discuss how administrative restructuring, land rights recognition, and participatory local governance can serve as durable alternatives to purely security-centric counter-insurgency frameworks.
 
 ========================================
-GS-4 ETHICS: Probity in Governance: Transparency, Accountability and RTI
+GS-4 ETHICS: Conflict of Interest, Whistleblowing and Ethical Governance
 ========================================
 
 Q4. (10 Marks | 150 words)
-Explain the fundamental ethical principle of 'integrity' and its intrinsic link to 'probity' in governance. How does upholding integrity influence public trust and foster accountability within the civil services?
+Explain the conceptual differences between apparent, potential, and actual conflicts of interest within public administration. How does an unaddressed conflict of interest erode public trust in governance structures even in the absence of explicit financial corruption?
 
 Q5. (10 Marks | 150 words)
-What are the inherent challenges a public servant faces in identifying and effectively managing potential 'conflicts of interest' when policy decisions impact their personal or familial stakes? How can a robust ethical framework guide such situations to uphold transparency?
+Examine the ethical dilemma faced by a public servant caught between institutional loyalty and the higher moral duty of protecting public interest through whistleblowing. What structural protections are necessary to shield whistleblowers from systemic retaliation while preventing vexatious complaints?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
-Ananya Sharma, a diligent officer with five years of service, is the District Project Director for the Rural Development Department in Bharatpur District. She is overseeing the implementation of the 'Gramin Awas Yojana', a flagship central welfare scheme providing housing for the rural poor. Her team has just completed a comprehensive survey and compiled a progress report on the scheme's beneficiaries and the quality of construction.
 
-Upon reviewing the preliminary report, her immediate superior, the District Collector, expresses strong dissatisfaction with the reported completion rates and quality metrics, stating they are far below target. Simultaneously, a local MLA, deeply invested in the scheme's perceived success for electoral gains, pressures Ananya to 'adjust' the figures to reflect a more favourable outcome, particularly regarding the number of houses completed and the percentage of satisfactory construction, ensuring the district shows impressive progress before the next review meeting.
+Alok Verma, a young IAS officer of the 2023 batch, is recently posted as the Sub-Divisional Magistrate in a rapidly urbanizing district witnessing massive real estate expansion. During a routine field inspection of a major infrastructure corridor, Alok discovers systematic irregularities in the fast-track land acquisition process, where agricultural lands belonging to vulnerable tribal communities were undervalued and illegally transferred to a consortium of influential private builders through connivance at the middle-management level.
 
-Ananya realises that manipulating the data would falsely represent the scheme's impact, diverting resources from genuinely needy areas and undermining public trust. However, refusing could jeopardise her career, create animosity with superiors and political figures, and potentially hinder other development projects in the district. The actual beneficiaries, whose conditions are misrepresented, would suffer the most from a distorted allocation of funds.
+When Alok initiates a formal inquiry and issues show-cause notices to the errant officials, he is subtly advised by his immediate superior to drop the matter, citing the imminent visit of the state chief minister and potential disruption to high-priority industrial investments. Simultaneously, a prominent local political leader exerts backchannel pressure, warning Alok that career progression in the district depends on administrative alignment with developmental expediency rather than procedural rigidity.
+
+The affected villagers are unaware of the systemic manipulation, while the junior staff in his office are divided between fear of retaliation and quiet support for Alok's integrity, leaving the young officer at a critical crossroads where any misstep could destroy marginalized livelihoods or derail his budding career.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-(b) What are the options available to Ananya Sharma? Evaluate each option with its merits and demerits. (100 words)
+
+(b) What are the options available to Alok Verma? Evaluate each option with its merits and demerits. (100 words)
+
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
