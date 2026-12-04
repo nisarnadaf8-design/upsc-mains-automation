@@ -1,38 +1,38 @@
-Date: 03 Dec 2026
+Date: 04 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Social Movements and Civil Society in India
+GS-1 SOCIETY: Education: Access, Equity, Quality and NEP 2020
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how contemporary social movements in India have shifted their focus from purely material redistribution claims to rights-based identity assertion and environmental justice. How has this evolution altered the nature of engagement between civil society groups and the modern state apparatus?
+Examine how the rapid proliferation of edtech platforms and commercial coaching culture is reshaping the foundational goals of equity and inclusivity in Indian school education. Analyse whether market-driven models are bridging learning gaps or deepening existing socio-economic disparities.
 
 Q2. (10 Marks | 150 words)
-To what extent can the resurgence of localized grassroots environmental movements in ecologically fragile zones be viewed as a structural critique of mainstream developmental models? Analyse the tensions that emerge when community preservation goals intersect with national infrastructure imperatives.
+To what extent does the implementation of foundational literacy and numeracy mandates under National Education Policy 2020 address the structural roots of early school dropout rates among marginalized communities? Discuss the institutional bottlenecks in translating policy intent into grassroots outcomes.
 
 Q3. (15 Marks | 250 words)
-Critically analyse the complex socio-economic drivers underpinning left-wing extremism in tribal heartlands while evaluating the efficacy of state-led developmental interventions. Discuss how administrative restructuring, land rights recognition, and participatory local governance can serve as durable alternatives to purely security-centric counter-insurgency frameworks.
+Evaluate the role of higher education as an engine of social mobility in contemporary India against the backdrop of rising commercialisation and differential access to quality institutions. How do historical social stratifications intersect with modern digital divides to influence career trajectories of first-generation learners from SC and ST backgrounds? Suggest policy measures to ensure that educational expansion translates into substantive social justice.
 
 ========================================
-GS-4 ETHICS: Conflict of Interest, Whistleblowing and Ethical Governance
+GS-4 ETHICS: Corruption: Causes, Effects, Prevention and Ethics
 ========================================
 
 Q4. (10 Marks | 150 words)
-Explain the conceptual differences between apparent, potential, and actual conflicts of interest within public administration. How does an unaddressed conflict of interest erode public trust in governance structures even in the absence of explicit financial corruption?
+Explain why otherwise upright and morally conscientious public servants sometimes succumb to systemic corruption. Analyse how institutional culture, peer pressure, and ambiguous bureaucratic norms erode individual moral autonomy within administrative hierarchies.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dilemma faced by a public servant caught between institutional loyalty and the higher moral duty of protecting public interest through whistleblowing. What structural protections are necessary to shield whistleblowers from systemic retaliation while preventing vexatious complaints?
+How far can technological interventions and algorithmic e-governance eliminate discretionary power in public service delivery without depersonalizing human empathy in administration? Discuss the ethical limits of relying solely on digital transparency to curb deeply ingrained cultural patterns of corruption.
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Alok Verma, a young IAS officer of the 2023 batch, is recently posted as the Sub-Divisional Magistrate in a rapidly urbanizing district witnessing massive real estate expansion. During a routine field inspection of a major infrastructure corridor, Alok discovers systematic irregularities in the fast-track land acquisition process, where agricultural lands belonging to vulnerable tribal communities were undervalued and illegally transferred to a consortium of influential private builders through connivance at the middle-management level.
+Alok Sharma is a conscientious Indian Administrative Service officer serving as the District Collector of a flood-prone district in eastern India. Following incessant monsoon rains, the district faces its worst deluge in a decade, leaving thousands displaced, homeless, and in desperate need of immediate food, medicine, and shelter relief funds disbursed directly from the state disaster response authority.
 
-When Alok initiates a formal inquiry and issues show-cause notices to the errant officials, he is subtly advised by his immediate superior to drop the matter, citing the imminent visit of the state chief minister and potential disruption to high-priority industrial investments. Simultaneously, a prominent local political leader exerts backchannel pressure, warning Alok that career progression in the district depends on administrative alignment with developmental expediency rather than procedural rigidity.
+The district administration receives an urgent verbal directive from a powerful state cabinet minister instructing Alok to divert thirty percent of the allocated relief funds toward a high-visibility urban beautification project in the constituency headquarters, falsely documenting the expenditure as emergency rescue operations. Simultaneously, local community leaders and ground-level civil society groups warn that any diversion of funds will result in starvation, disease outbreaks, and loss of human life among the marooned tribal population in remote riverine blocks, while the district media threatens an expose.
 
-The affected villagers are unaware of the systemic manipulation, while the junior staff in his office are divided between fear of retaliation and quiet support for Alok's integrity, leaving the young officer at a critical crossroads where any misstep could destroy marginalized livelihoods or derail his budding career.
+The affected stakeholders include the vulnerable flood victims dependent on timely aid, the political executive holding administrative leverage over Alok's career progression, the subordinate officials caught between legal duty and fear of political backlash, and the public trust vested in the district administration.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Alok Verma? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Alok Sharma? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
