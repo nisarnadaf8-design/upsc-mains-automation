@@ -1,36 +1,38 @@
-Date: 05 Dec 2026
+Date: 06 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Health: Public Health System and Social Determinants
+GS-1 SOCIETY: Tribal Communities: Issues, Rights and Constitutional Safeguards
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how entrenched social stratification along caste and gender lines continues to shape epidemiological vulnerability and health-seeking behaviour in rural India. Discuss why traditional public health outreach often fails to address these underlying social determinants effectively.
+Examine how the operational ambiguities within the Forest Rights Act 2006 regarding community forest resource rights have led to administrative friction and fragmentation of traditional governance structures in central Indian forest belts.
 
 Q2. (10 Marks | 150 words)
-How has the transition towards a digital-first public healthcare delivery model influenced the rural-urban health divide in contemporary India? Critically evaluate the accessibility barriers faced by marginalized populations in benefiting from such technology-driven health interventions.
+Critically evaluate the efficacy of the Fifth Schedule in insulating scheduled areas from the adverse socio-economic impacts of unmitigated industrial land acquisition and mineral extraction.
 
 Q3. (15 Marks | 250 words)
-Persistent high rates of stunting, wasting, and anaemia among children and women in India indicate a structural failure that transcends mere food availability. In the context of data emerging from recent national health surveys, critically analyse the socio-economic and gender dimensions of nutritional deprivation. Discuss how intersectoral convergence between public health, sanitation, and women empowerment schemes can alter this trajectory.
+Discuss the complex interplay between left-wing extremism and tribal alienation, arguing how a security-centric counter-insurgency model must be fundamentally re-engineered to address the deep-seated structural deficits in health, education, and livelihood infrastructure within remote tribal districts.
 
 ========================================
-GS-4 ETHICS: Corporate Governance and Business Ethics
+GS-4 ETHICS: Ethics in Public and Private Relationships
 ========================================
 
 Q4. (10 Marks | 150 words)
-Examine the transition from a pure shareholder wealth maximization model to a comprehensive stakeholder value model of corporate governance. How does the adoption of stakeholder capitalism align more closely with ethical obligations towards society and the environment?
+What do you understand by the ethics of gift-giving and hospitality in the administrative setup, and how do traditional societal expectations of reciprocity complicate a civil servant's adherence to professional integrity and neutrality?
 
 Q5. (10 Marks | 150 words)
-What are the primary ethical dilemmas involved when major corporations engage in greenwashing through strategic marketing and consumer communication? Discuss how deceptive environmental claims erode consumer trust and violate the core principles of business accountability.
+Examine the ethical tensions that arise when professional obligations of maintaining official confidentiality clash with the moral imperatives of administrative transparency and public accountability in modern governance.
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Rajesh Kumar is serving as the Member Secretary of the State Pollution Control Board in a heavily industrialized district known for its pharmaceutical and chemical manufacturing units. The region has witnessed rapid economic growth and employment generation, but this has come at a severe ecological cost, with local water bodies showing alarming levels of toxic heavy metal contamination and air quality deteriorating far beyond permissible limits.
+Ramesh Kumar, a middle-level Indian Administrative Service officer, is posted as the Director of Finance in a vital public welfare department in a resource-rich state. Known for his uncompromising integrity, Ramesh recently uncovered a massive procurement scam involving the embezzlement of funds earmarked for rural healthcare infrastructure, implicating senior bureaucrats and politically influential contractors.
 
-Recently, the inspection wing of the Board detected major environmental violations by Apex Chemicals, the largest and most influential industrial conglomerate in the state, which has been directly dumping untreated industrial effluent into a major seasonal river. When Rajesh initiated the process for issuing a closure notice and heavy financial penalties, he received subtle warnings from senior political functionaries and explicit pressure from the state industry minister, who cited potential job losses, capital flight, and economic instability as reasons to overlook the lapses. Simultaneously, local farming and fishing communities have launched aggressive protests, threatening to gherao the Board offices if swift penal action is not taken against the polluting industry.
+When Ramesh formally registered his audit objections and reported the multi-crore fraud to central investigative authorities, the retaliation was swift, systematic, and vicious. He was transferred overnight to a defunct non-descript department, subjected to fabricated departmental inquiries for alleged administrative delays, and his family began receiving anonymous threats to their safety, while colleagues chose to distance themselves out of professional self-preservation.
 
-The decision before Rajesh involves choosing between bowing to political expediency to protect short-term economic metrics while failing his statutory duty, or enforcing environmental law strictly and risking his career progression, administrative harassment, and economic disruption in the region.
+The situation places Ramesh at a crossroads where his professional commitment to truth and financial probity is directly pitted against his personal duty to safeguard his family's well-being and his own career trajectory, testing the institutional mechanisms designed to protect public sector whistleblowers.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
+
+(b) What are the options available to Ramesh Kumar? Evaluate each option with its merits and demerits. (100 words)
+
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
