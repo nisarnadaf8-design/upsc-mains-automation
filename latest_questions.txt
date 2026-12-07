@@ -1,38 +1,37 @@
-Date: 06 Dec 2026
+Date: 07 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Tribal Communities: Issues, Rights and Constitutional Safeguards
+GS-1 SOCIETY: Minority Issues, Secularism and Social Harmony
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the operational ambiguities within the Forest Rights Act 2006 regarding community forest resource rights have led to administrative friction and fragmentation of traditional governance structures in central Indian forest belts.
+Examine how the constitutional guarantees extended to religious and linguistic minorities function as a safeguard against majoritarian tendencies within a diverse democracy. Discuss whether the current institutional mechanisms adequately balance individual human rights with group cultural preservation.
 
 Q2. (10 Marks | 150 words)
-Critically evaluate the efficacy of the Fifth Schedule in insulating scheduled areas from the adverse socio-economic impacts of unmitigated industrial land acquisition and mineral extraction.
+What do you understand by the concept of positive secularism in the Indian context, and how does it differ from strict western models of separation between state and religion? Analyse its operational efficacy in managing inter-communal friction in contemporary urban spaces.
 
 Q3. (15 Marks | 250 words)
-Discuss the complex interplay between left-wing extremism and tribal alienation, arguing how a security-centric counter-insurgency model must be fundamentally re-engineered to address the deep-seated structural deficits in health, education, and livelihood infrastructure within remote tribal districts.
+Critically evaluate the socio-legal debate surrounding the Uniform Civil Code through the dual lenses of gender justice and cultural autonomy for minority groups. How can a pluralistic democracy harmonize personal law reforms with the constitutional promise of equality before law without generating alienation among minority communities? Illustrate with suitable examples.
 
 ========================================
-GS-4 ETHICS: Ethics in Public and Private Relationships
+GS-4 ETHICS: Social Influence, Persuasion and Moral Development
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by the ethics of gift-giving and hospitality in the administrative setup, and how do traditional societal expectations of reciprocity complicate a civil servant's adherence to professional integrity and neutrality?
+How does Kohlberg's post-conventional stage of moral development influence a civil servant's capacity to uphold public interest when confronted with systemic corruption and entrenched bureaucratic status quo? Explain the significance of internalizing autonomous ethical principles over mere compliance with hierarchical rules.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical tensions that arise when professional obligations of maintaining official confidentiality clash with the moral imperatives of administrative transparency and public accountability in modern governance.
+Examine the ethical boundaries between legitimate administrative persuasion and coercive manipulation when implementing welfare schemes in socially stratified communities. How can civil servants employ principles of social influence without undermining the agency and dignity of vulnerable beneficiaries?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
+Alok Verma is the District Collector of a remote, mineral-rich district in Central India, tasked with overseeing the expedited clearance of a strategically vital national green energy corridor project. The transmission line passes through ancestral forest lands and sacred groves inhabited by a Particularly Vulnerable Tribal Group, whose customary rights are protected under constitutional provisions, yet whose consent is deeply divided due to intense persuasion by external civil society groups and promises of compensation by corporate intermediaries.
 
-Ramesh Kumar, a middle-level Indian Administrative Service officer, is posted as the Director of Finance in a vital public welfare department in a resource-rich state. Known for his uncompromising integrity, Ramesh recently uncovered a massive procurement scam involving the embezzlement of funds earmarked for rural healthcare infrastructure, implicating senior bureaucrats and politically influential contractors.
+The dilemma before Alok is stark: while fast-tracking the national project is imperative for energy security and regional industrial growth, forcing the project through risks severe social unrest, alienation of indigenous communities, and potential violation of statutory safeguards. He faces immense pressure from the state energy ministry to issue immediate land acquisition orders, while local community elders threaten Jal-Jangal-Jamin protests, and influential political actors urge him to bypass cumbersome environmental consultations to meet impending national deadlines.
 
-When Ramesh formally registered his audit objections and reported the multi-crore fraud to central investigative authorities, the retaliation was swift, systematic, and vicious. He was transferred overnight to a defunct non-descript department, subjected to fabricated departmental inquiries for alleged administrative delays, and his family began receiving anonymous threats to their safety, while colleagues chose to distance themselves out of professional self-preservation.
-
-The situation places Ramesh at a crossroads where his professional commitment to truth and financial probity is directly pitted against his personal duty to safeguard his family's well-being and his own career trajectory, testing the institutional mechanisms designed to protect public sector whistleblowers.
+The affected stakeholders include the marginalized indigenous population facing displacement and cultural erosion, the state government seeking economic milestones, national energy consumers requiring reliable power, and district administration caught between developmental imperatives and statutory duties. Both coercive implementation and indefinite delay carry heavy socio-economic and administrative costs.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Ramesh Kumar? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Alok Verma? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
