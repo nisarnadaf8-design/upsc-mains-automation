@@ -1,37 +1,38 @@
-Date: 07 Dec 2026
+Date: 08 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Minority Issues, Secularism and Social Harmony
+GS-1 SOCIETY: Child Labour, Bonded Labour and Human Trafficking
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the constitutional guarantees extended to religious and linguistic minorities function as a safeguard against majoritarian tendencies within a diverse democracy. Discuss whether the current institutional mechanisms adequately balance individual human rights with group cultural preservation.
+Examine how the evolution of informal gig and digital micro-task economies has complicated the identification and regulation of traditional child labour in urban supply chains. Discuss the inadequacies of current legislative enforcement mechanisms in addressing these modern, decentralized forms of juvenile economic exploitation.
 
 Q2. (10 Marks | 150 words)
-What do you understand by the concept of positive secularism in the Indian context, and how does it differ from strict western models of separation between state and religion? Analyse its operational efficacy in managing inter-communal friction in contemporary urban spaces.
+What do you understand by the concept of intergenerational debt bondage in agrarian societies, and how do inadequate institutional credit linkages perpetuate this form of modern slavery despite stringent legal prohibitions? Analyse the structural impediments that hinder the effective rehabilitation of liberated bonded labourers.
 
 Q3. (15 Marks | 250 words)
-Critically evaluate the socio-legal debate surrounding the Uniform Civil Code through the dual lenses of gender justice and cultural autonomy for minority groups. How can a pluralistic democracy harmonize personal law reforms with the constitutional promise of equality before law without generating alienation among minority communities? Illustrate with suitable examples.
+Critically analyse the complex nexus between interstate migration, climate-induced displacement, and human trafficking networks targeting vulnerable women and minors in India. Discuss how the lack of uniform legal protections and fragmented interstate intelligence sharing exacerbate this transnational crime. In this context, evaluate the effectiveness of existing international conventions and domestic obligations in safeguarding migrant populations from predatory syndicates.
 
 ========================================
-GS-4 ETHICS: Social Influence, Persuasion and Moral Development
+GS-4 ETHICS: Human Values: Lessons from Lives, Literature and History
 ========================================
 
 Q4. (10 Marks | 150 words)
-How does Kohlberg's post-conventional stage of moral development influence a civil servant's capacity to uphold public interest when confronted with systemic corruption and entrenched bureaucratic status quo? Explain the significance of internalizing autonomous ethical principles over mere compliance with hierarchical rules.
+Explain the significance of historical role models and moral exemplars from the Indian freedom struggle in shaping the foundational values of modern civil servants. How does studying their acts of selfless sacrifice and ideological steadfastness help contemporary administrators navigate moral ambiguity and institutional pressures?
 
 Q5. (10 Marks | 150 words)
-Examine the ethical boundaries between legitimate administrative persuasion and coercive manipulation when implementing welfare schemes in socially stratified communities. How can civil servants employ principles of social influence without undermining the agency and dignity of vulnerable beneficiaries?
+How should a civil servant balance the virtues of administrative efficiency with the deep-seated humanitarian values of compassion and humility when dealing with marginalized citizens? Examine the psychological and professional challenges an official faces when cultivating empathy without compromising objective rule-based governance.
 
 Q6. (20 Marks | 300 words) — CASE STUDY
-Alok Verma is the District Collector of a remote, mineral-rich district in Central India, tasked with overseeing the expedited clearance of a strategically vital national green energy corridor project. The transmission line passes through ancestral forest lands and sacred groves inhabited by a Particularly Vulnerable Tribal Group, whose customary rights are protected under constitutional provisions, yet whose consent is deeply divided due to intense persuasion by external civil society groups and promises of compensation by corporate intermediaries.
 
-The dilemma before Alok is stark: while fast-tracking the national project is imperative for energy security and regional industrial growth, forcing the project through risks severe social unrest, alienation of indigenous communities, and potential violation of statutory safeguards. He faces immense pressure from the state energy ministry to issue immediate land acquisition orders, while local community elders threaten Jal-Jangal-Jamin protests, and influential political actors urge him to bypass cumbersome environmental consultations to meet impending national deadlines.
+Rajesh Kumar is posted as the District Registrar of Cooperative Societies in a resource-rich district. The region is currently gearing up for high-stakes local body elections, and the ruling political party is desperate to showcase its flagship cooperative housing scheme as a massive success story. 
 
-The affected stakeholders include the marginalized indigenous population facing displacement and cultural erosion, the state government seeking economic milestones, national energy consumers requiring reliable power, and district administration caught between developmental imperatives and statutory duties. Both coercive implementation and indefinite delay carry heavy socio-economic and administrative costs.
+Rajesh receives direct, verbal instructions from the state minister for cooperatives, conveyed through a senior bureaucratic superior, to fast-track and issue clearance certificates to thirty newly formed housing societies. Upon preliminary scrutiny, Rajesh discovers that these societies are entirely fictitious entities created overnight by local political heavyweights to misappropriate public land and divert subsidized state funds. When Rajesh politely points out the legal irregularities and refuses to sign the documents without due verification, he is warned of immediate suspension, departmental inquiries, and career stagnation, while local party workers begin staging protests outside his office.
+
+The decision affects the general public who will lose common land, the genuine cooperative members awaiting legitimate housing, the integrity of the administrative machinery, and Rajesh's own family who depend on his stable career. Both compliance and defiance carry heavy personal and professional risks.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Alok Verma? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
