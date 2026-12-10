@@ -1,38 +1,36 @@
-Date: 09 Dec 2026
+Date: 10 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Social Capital, NGOs and Voluntary Sector
+GS-1 SOCIETY: Media, Social Media and Their Role in Society
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the erosion of bridging social capital in modern urban neighborhoods affects collective action and community resilience during public health emergencies. Discuss the mechanisms through which trust networks can be deliberately rebuilt in fragmented metropolitan spaces.
+Examine how algorithmic curation and hyper-personalized content loops on social media platforms accelerate societal polarization in contemporary India. Discuss the implications of echo chambers on the foundational values of deliberative democracy and civic discourse.
 
 Q2. (10 Marks | 150 words)
-What do you understand by the commodification of voluntarism, and how has the proliferation of donor-driven NGOs altered the traditional dynamics of grassroots mobilization in rural India? 
+What do you understand by the concept of weaponized disinformation during critical public health or electoral events? Analyse the efficacy of current regulatory frameworks in curbing malicious content without compromising the fundamental rights of citizens.
 
 Q3. (15 Marks | 250 words)
-Critically analyse the socio-political and economic implications of heightened regulatory compliance requirements on the operational autonomy of civil society organizations in India. Discuss how recent legislative adjustments have transformed the relationship between the developmental state and grassroots voluntary networks, keeping in mind issues of accountability and grassroots empowerment.
+Critically analyse the socio-economic and cultural ramifications of the widening digital divide between urban and rural India regarding access to verified information. Discuss how differential digital literacy exacerbates existing structural inequalities along gender and caste lines. Evaluate the policy measures needed to transform digital infrastructure into an engine of inclusive social empowerment.
 
 ========================================
-GS-4 ETHICS: Ethical Concerns in International Relations and Global Issues
+GS-4 ETHICS: Case Studies: Disaster, Corruption, Political Pressure and Dilemmas
 ========================================
 
 Q4. (10 Marks | 150 words)
-How does the principle of intergenerational equity challenge the traditional Westphalian conception of state sovereignty in the framing of global climate agreements? Explain the philosophical foundations that obligate current nation-states to protect the ecological rights of unborn populations.
+What do you understand by administrative courage in the face of institutionalized political corruption? Explain how adherence to constitutional morality acts as a moral anchor for a civil servant when professional duties conflict with partisan political loyalty.
 
 Q5. (10 Marks | 150 words)
-Examine the moral dilemmas faced by global financial institutions when imposing broad economic sanctions that inadvertently cause severe humanitarian distress among vulnerable civilian populations in target countries. What are the limits of utilitarian calculus in justifying collateral suffering for geopolitical compliance?
+Examine the ethical dimensions of navigating whistleblowing protocols within hierarchical government structures. How should a bureaucrat balance the duty of confidentiality toward the organization against the supreme ethical obligation to protect public interest and human rights?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Alok Verma is a senior civil servant serving as the Additional Secretary in the Department of Sensitive Infrastructure and Procurement. His department has recently finalized a major modernization contract for critical public utilities, a project that has drawn intense public scrutiny due to significant financial outlays and potential security implications.
+Rajesh Kumar, a young and upright IAS officer serving as the District Collector of an industrially vibrant district, receives credible intelligence regarding severe labor law violations in a manufacturing unit on the outskirts of the town. During a surprise midnight inspection of the facility, accompanied by local labor inspectors, Rajesh discovers dozens of underage children working in hazardous conditions, handling toxic chemicals without protective gear. 
 
-A persistent Right to Information activist has filed an exhaustive application demanding complete disclosure of internal noting, vendor evaluation criteria, and third-party security audits related to the project. While the transparency law encourages maximum disclosure in the public interest, the Ministry of Home Affairs has issued a strict advisory classifying certain underlying technical documents under official secrecy to prevent strategic vulnerabilities.
+Upon verifying the ownership records and questioning the plant managers, Rajesh is stunned to discover that the factory is owned by a powerful, multi-term ruling party legislator who holds significant sway over the state cabinet and the administrative machinery. Within hours of the raid, Rajesh receives an urgent phone call from an influential political heavyweight advising him to drop the matter quietly, citing the ruling party's upcoming electoral interests, followed by implicit threats regarding his career progression and frequent undesirable transfers. Concurrently, local labor unions and civil society groups catch wind of the inspection and demand immediate public action, transparency, and arrest of the owners, while the distressed families of the child laborers remain vulnerable to intimidation.
 
-Alok finds himself caught between the statutory mandate of democratic accountability and the compelling duty to protect national security. The political leadership is quietly pressuring him to deny the entire application citing broad security exemptions to avoid political embarrassment, whereas civil society groups and media outlets have launched a public campaign branding his office as opaque and defensive.
+The crisis involves multiple stakeholders including the exploited children, the powerful politician, the state administration, the civil society, and Rajesh himself, where inaction perpetuates grave human rights violations, while aggressive legal action threatens severe institutional retaliation and disruption of public order.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-
-(b) What are the options available to Alok Verma? Evaluate each option with its merits and demerits. (100 words)
-
+(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
