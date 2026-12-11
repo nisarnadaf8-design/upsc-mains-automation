@@ -1,36 +1,38 @@
-Date: 10 Dec 2026
+Date: 12 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Media, Social Media and Their Role in Society
+GS-1 SOCIETY: Role of Women: Empowerment, Violence and Representation
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how algorithmic curation and hyper-personalized content loops on social media platforms accelerate societal polarization in contemporary India. Discuss the implications of echo chambers on the foundational values of deliberative democracy and civic discourse.
+Examine how the feminisation of poverty operates as an intergenerational cycle in rural households, driven by structural barriers in asset ownership and unequal access to institutional credit.
 
 Q2. (10 Marks | 150 words)
-What do you understand by the concept of weaponized disinformation during critical public health or electoral events? Analyse the efficacy of current regulatory frameworks in curbing malicious content without compromising the fundamental rights of citizens.
+Discuss the extent to which grassroots financial collectivization through Self Help Groups has transitioned from mere microcredit platforms to effective instruments of socio-political negotiation for rural women.
 
 Q3. (15 Marks | 250 words)
-Critically analyse the socio-economic and cultural ramifications of the widening digital divide between urban and rural India regarding access to verified information. Discuss how differential digital literacy exacerbates existing structural inequalities along gender and caste lines. Evaluate the policy measures needed to transform digital infrastructure into an engine of inclusive social empowerment.
+Critically analyze the socio-legal and structural impediments that continue to depress female labor force participation in India despite rising educational attainment among young women. Evaluate the efficacy of recent administrative measures in bridging this persistent gender gap across formal and informal economic sectors.
 
 ========================================
-GS-4 ETHICS: Case Studies: Disaster, Corruption, Political Pressure and Dilemmas
+GS-4 ETHICS: Attitude: Formation, Change and Social Influence
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by administrative courage in the face of institutionalized political corruption? Explain how adherence to constitutional morality acts as a moral anchor for a civil servant when professional duties conflict with partisan political loyalty.
+Explain how cognitive dissonance manifests when an administrator encounters deep-seated bureaucratic traditions that contradict modern public service values. How can an official constructively resolve this inner conflict to drive institutional attitude change?
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dimensions of navigating whistleblowing protocols within hierarchical government structures. How should a bureaucrat balance the duty of confidentiality toward the organization against the supreme ethical obligation to protect public interest and human rights?
+Examine the impact of administrative stereotyping and societal prejudice on marginalized citizen groups during the delivery of public welfare schemes. What ethical safeguards must be institutionalized to ensure objective and empathetic service delivery?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Rajesh Kumar, a young and upright IAS officer serving as the District Collector of an industrially vibrant district, receives credible intelligence regarding severe labor law violations in a manufacturing unit on the outskirts of the town. During a surprise midnight inspection of the facility, accompanied by local labor inspectors, Rajesh discovers dozens of underage children working in hazardous conditions, handling toxic chemicals without protective gear. 
+Rakesh Sharma, a 2018-batch IAS officer, is currently posted as the District Collector of a flood-prone district in eastern India. Following an unprecedented cloudburst, a massive multi-crore disaster relief and rehabilitation operation is underway, involving the distribution of food packets, medical supplies, and temporary shelter materials to thousands of displaced families.
 
-Upon verifying the ownership records and questioning the plant managers, Rajesh is stunned to discover that the factory is owned by a powerful, multi-term ruling party legislator who holds significant sway over the state cabinet and the administrative machinery. Within hours of the raid, Rajesh receives an urgent phone call from an influential political heavyweight advising him to drop the matter quietly, citing the ruling party's upcoming electoral interests, followed by implicit threats regarding his career progression and frequent undesirable transfers. Concurrently, local labor unions and civil society groups catch wind of the inspection and demand immediate public action, transparency, and arrest of the owners, while the distressed families of the child laborers remain vulnerable to intimidation.
+While personally inspecting the central warehouse and verifying transit logs, Rakesh discovers unmistakable digital and physical evidence of gross procurement fraud and quality compromise in relief materials. The trail directly implicates his immediate superior, a senior IAS officer heading the State Disaster Management Authority, who had personally pushed for the emergency contract to be awarded to a politically connected shell supplier. Within hours, the senior colleague visits Rakesh, appealing to bureaucratic solidarity and political expediency, warning that an investigation right now will stall relief delivery, invite adverse media scrutiny, and ruin the career of the entire district administration.
 
-The crisis involves multiple stakeholders including the exploited children, the powerful politician, the state administration, the civil society, and Rajesh himself, where inaction perpetuates grave human rights violations, while aggressive legal action threatens severe institutional retaliation and disruption of public order.
+The primary stakeholders include the vulnerable disaster-affected citizens awaiting quality relief, the integrity of the civil services, the public exchequer, and Rakesh's own professional future and family security. Both immediate whistleblowing and calculated silence carry severe legal, moral, and humanitarian consequences.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
+
+(b) What are the options available to Rakesh Sharma? Evaluate each option with its merits and demerits. (100 words)
+
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
