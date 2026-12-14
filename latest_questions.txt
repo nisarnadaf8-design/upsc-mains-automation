@@ -1,36 +1,37 @@
-Date: 13 Dec 2026
+Date: 14 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Communalism, Regionalism and Secularism
+GS-1 SOCIETY: Population: Demographic Dividend, Ageing and Migration
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the mobilization of sub-national identities through regional political movements redefines the federal balance in contemporary India. Discuss whether such regional assertions act as catalysts for local empowerment or impediments to cohesive national integration.
+Examine how the rapid transition toward a silver economy presents distinct socioeconomic restructuring challenges for a country historically accustomed to youth-centric development paradigms. What strategic policy frameworks are required to convert the silver demographic from a welfare liability into an active productive asset?
 
 Q2. (10 Marks | 150 words)
-Critically evaluate the argument that the institutional practice of principled distance under Indian secularism offers a more harmonious model for managing religious diversity than the strict separation doctrine of Western secularism. How do shifting social realities test this constitutional promise?
+How has inter-state circular migration transformed the socio-cultural fabric of urban informal settlements, and what institutional gaps exist in extending social security and political enfranchisement to these transient populations?
 
 Q3. (15 Marks | 250 words)
-Analyse the structural transformation of communal narratives from traditional offline grievance-sharing to algorithmic amplification on social media platforms. In this context, discuss the socio-political consequences of digital echo chambers on syncretic traditions and suggest institutional measures to preserve India's composite culture.
+Critically analyse the premise that India's demographic dividend window is closing unevenly across states, accentuating regional disparities. Discuss how localized human capital formation, female labour force participation, and technological automation must be integrated into a holistic population policy beyond mere fertility regulation.
 
 ========================================
-GS-4 ETHICS: Civil Services Values: Integrity, Impartiality and Empathy
+GS-4 ETHICS: Emotional Intelligence in Governance and Leadership
 ========================================
 
 Q4. (10 Marks | 150 words)
-Explain the distinction between acting in accordance with the letter of the law and upholding the spirit of integrity within public administration. Why is moral courage considered essential for civil servants navigating this nuanced terrain?
+What do you understand by self-regulation in the context of crisis management by field administrators, and how does the absence of this emotional intelligence competency lead to institutional paralysis during public emergencies?
 
 Q5. (10 Marks | 150 words)
-Examine the role of evidence-based policymaking as a tool for administrative objectivity in contemporary governance. How can an administrator balance empirical data with empathy for marginalized populations whose lived realities defy statistical representation?
+Examine the role of empathy as a decisive administrative tool for overcoming bureaucratic apathy and designing inclusive last-mile welfare delivery systems. Illustrate your answer with suitable governance contexts.
 
 Q6. (20 Marks | 300 words) — CASE STUDY
+Raman Sharma, an IPS officer of the 2012 batch, is currently posted as the Superintendent of Police in a strategically important and sensitive district. During an ongoing confidential internal audit of the district police modernization fund and procurement wing, Raman discovers irrefutable digital and paper evidence pointing to a multi-crore equipment procurement scam involving substandard safety gear and inflated billing, managed by a syndicate operating within his own department over the last five years.
 
-Rakesh Sharma, an IAS officer of the 2018 batch, is posted as the District Collector of a remote, mineral-rich tribal district. The region is home to a Particularly Vulnerable Tribal Group whose traditional livelihoods, sacred groves, and habitation areas fall directly within a newly notified industrial mining zone approved by the state government. The state cabinet has issued strict, time-bound directives to acquire the land immediately, citing urgent national energy security and massive expected industrial revenue.
+The dilemma deepens when Raman finds that his immediate superior, the Inspector General of Police, along with a powerful state cabinet minister, are direct beneficiaries and key patrons of this syndicate. The minister informally summons Raman, offering him a lucrative posting of his choice in exchange for burying the audit report, while subtly hinting at career destruction and fabricated departmental inquiries if he pursues the matter. On the other hand, remaining silent would mean compromising the lives of junior constabulary personnel who rely on substandard safety equipment daily, while destroying public trust in the police force.
 
-Rakesh faces an intense ethical dilemma when local tribal leaders present compelling evidence that the mandatory prior informed consent under constitutional provisions was bypassed, and mass eviction would threaten their physical and cultural survival. On one side, the state government threatens disciplinary action for insubordination and delays in infrastructure rollout, while powerful local political actors are colluding with corporate entities pushing for immediate clearance. On the other side, civil society groups and tribal elders are threatening violent agitations if the administration proceeds with the acquisition.
-
-The decision impacts thousands of indigenous families facing displacement, the state's economic credibility, the rule of law, and the personal career trajectory of Rakesh, who is known for his upright service record.
+The primary stakeholders include Raman Sharma, the exploited junior personnel facing safety risks, the corrupt syndicate within the department, the political executive, and the broader public whose faith in the rule of law hangs in the balance. Both action and inaction carry severe professional, moral, and personal consequences.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-(b) What are the options available to Rakesh Sharma? Evaluate each option with its merits and demerits. (100 words)
+
+(b) What are the options available to Raman Sharma? Evaluate each option with its merits and demerits. (100 words)
+
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
