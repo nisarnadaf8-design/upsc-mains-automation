@@ -1,38 +1,35 @@
-Date: 16 Dec 2026
+Date: 17 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Urbanisation: Smart Cities, Slums and Urban Governance
+GS-1 SOCIETY: Globalisation and Its Impact on Indian Society
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the proliferation of informal settlements and urban slums reflects systemic governance failures in municipal resource allocation and spatial planning rather than merely a consequence of unchecked rural-urban migration. 
+Examine how the rapid integration of global platform economies and algorithmic management practices are fundamentally restructuring traditional labor relations and social stratification in urban India. Discuss the implications of these changes for traditional community support networks and worker solidarity.
 
 Q2. (10 Marks | 150 words)
-Critically evaluate the extent to which the institutional mechanisms envisaged under the Seventy Fourth Constitutional Amendment Act have been effectively operationalized to ensure genuine fiscal and functional decentralisation in metropolitan governance.
+How has the intersection of transnational media flows and consumer capitalism redefined the aspirations and consumption patterns of rural youth in contemporary India? Critically evaluate whether this trend fosters greater social mobility or accentuates the rural-urban cultural divide.
 
 Q3. (15 Marks | 250 words)
-Discuss the technological, administrative and socio economic barriers that have hindered the realization of the original promise of the Smart Cities Mission in transforming urban infrastructure. Analyse how these technological interventions have inadvertently aggravated spatial exclusion and marginalization among vulnerable urban populations.
+Critically analyse the paradox of women empowerment under the influence of globalisation in India, where greater participation in the formal corporate workforce often coexists with persisting domestic burdens and emerging forms of digital harassment. Discuss how legal frameworks and social policies must evolve to address these multi-dimensional challenges.
 
 ========================================
-GS-4 ETHICS: Moral Thinkers: Aristotle, Kant, Plato and Kautilya
+GS-4 ETHICS: Probity in Governance: Transparency, Accountability and RTI
 ========================================
 
 Q4. (10 Marks | 150 words)
-Explain how Aristotelian virtue ethics, specifically the cultivation of moral habits through the doctrine of the mean, provides a robust framework for shaping the character and discretionary decision making of a modern civil servant.
+What do you understand by the concept of institutional dissent in public administration? Explain how balancing the ethical imperative of professional loyalty to the government with the higher constitutional duty towards public interest remains a central challenge for modern civil servants.
 
 Q5. (10 Marks | 150 words)
-Examine the contemporary relevance of Kautilyan statecraft as outlined in the Arthashastra, particularly its core emphasis on the welfare of the subjects and the ethical responsibilities of the ruler in upholding institutional integrity.
+Examine the ethical dimensions of managing conflicts of interest in public procurement and policymaking. How can robust transparency mechanisms and citizen oversight help bridge the trust deficit between state institutions and the citizenry?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
+Rajesh Kumar is a dedicated Indian Administrative Service officer posted as the District Collector of a predominantly agrarian and tribal district. The state government recently launched a flagship direct benefit and nutritional support scheme for adolescent girls and pregnant women, heavily reliant on ground-level biometric verification and local reporting. During a surprise field inspection, Rajesh discovers systemic data entry failures, fake beneficiary entries, and severe under-reporting of actual malnutrition cases by frontline block officials, largely driven by corrupt local intermediaries. 
 
-Alok Kumar, a 2018 batch Indian Administrative Service officer, is serving as the District Magistrate of a communally sensitive district with a history of sporadic sectarian violence. Recently, a minor altercation between two youth groups from different communities during a religious procession escalated into widespread stone-pelting, arson and damage to public property, leaving several individuals injured. 
+When Rajesh prepares to submit a factual adverse performance report to the state secretariat, he is summoned by the ruling party legislator of the region who implicitly threatens his career progression and urges him to upwardly massage the beneficiary data to project the scheme as a resounding success ahead of upcoming state elections. Simultaneously, the state principal secretary calls privately, advising Rajesh to avoid unnecessary administrative turbulence that could embarrass the department publicly, hinting that compliance would ensure a lucrative posting in the capital.
 
-As Alok moves swiftly to impose curfew, deploy security forces and initiate impartial investigations, he faces intense pressure from powerful local political masters and ruling party functionaries. The politicians demand targeted arrests of specific individuals belonging to a particular community to appease their vote bank, warning Alok of immediate administrative transfer and career stagnation if he fails to comply with their partisan directives. 
-
-The primary stakeholders include the district administration, the local police, vulnerable minority and majority populations, local political actors and the rule of law. Any yielding to political pressure would permanently damage community trust and institutional neutrality, whereas strict defiance could result in administrative isolation and prolonged professional obstruction.
+The integrity of the public welfare delivery system, the survival and nutritional security of vulnerable tribal populations, the morale of honest subordinate field staff, and Rajesh's personal career security hang in a delicate balance, with both acquiescence and immediate confrontation carrying severe personal and institutional fallout.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-
-(b) What are the options available to Alok Kumar? Evaluate each option with its merits and demerits. (100 words)
-
+(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
