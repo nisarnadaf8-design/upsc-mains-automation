@@ -1,35 +1,37 @@
-Date: 17 Dec 2026
+Date: 18 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Globalisation and Its Impact on Indian Society
+GS-1 SOCIETY: Social Movements and Civil Society in India
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the rapid integration of global platform economies and algorithmic management practices are fundamentally restructuring traditional labor relations and social stratification in urban India. Discuss the implications of these changes for traditional community support networks and worker solidarity.
+Examine how contemporary civil society initiatives in India have evolved from rights-based agitations into crucial partners in grassroots policy formulation and service delivery. What are the systemic bottlenecks that hinder their effective collaboration with the state machinery?
 
 Q2. (10 Marks | 150 words)
-How has the intersection of transnational media flows and consumer capitalism redefined the aspirations and consumption patterns of rural youth in contemporary India? Critically evaluate whether this trend fosters greater social mobility or accentuates the rural-urban cultural divide.
+Critically evaluate the structural transformation of environmental and tribal movements in the post-globalisation era, highlighting how they negotiate the dichotomy between ecological conservation and developmental aspirations.
 
 Q3. (15 Marks | 250 words)
-Critically analyse the paradox of women empowerment under the influence of globalisation in India, where greater participation in the formal corporate workforce often coexists with persisting domestic burdens and emerging forms of digital harassment. Discuss how legal frameworks and social policies must evolve to address these multi-dimensional challenges.
+Discuss the multi-dimensional socioeconomic and political drivers underlying left-wing extremism in central India while analysing the paradigm shift in the state response from a purely security-centric approach to integrated development-driven governance.
 
 ========================================
-GS-4 ETHICS: Probity in Governance: Transparency, Accountability and RTI
+GS-4 ETHICS: Conflict of Interest, Whistleblowing and Ethical Governance
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by the concept of institutional dissent in public administration? Explain how balancing the ethical imperative of professional loyalty to the government with the higher constitutional duty towards public interest remains a central challenge for modern civil servants.
+How does the phenomenon of the revolving door create institutional conflict of interest in regulatory governance? Explain with suitable arguments how such practices erode public trust in autonomous public bodies.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dimensions of managing conflicts of interest in public procurement and policymaking. How can robust transparency mechanisms and citizen oversight help bridge the trust deficit between state institutions and the citizenry?
+Examine the ethical dilemma faced by a public servant caught between organizational loyalty and the moral imperative of whistleblowing when encountering institutional corruption. How can statutory frameworks better protect such individuals from professional victimization?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
-Rajesh Kumar is a dedicated Indian Administrative Service officer posted as the District Collector of a predominantly agrarian and tribal district. The state government recently launched a flagship direct benefit and nutritional support scheme for adolescent girls and pregnant women, heavily reliant on ground-level biometric verification and local reporting. During a surprise field inspection, Rajesh discovers systemic data entry failures, fake beneficiary entries, and severe under-reporting of actual malnutrition cases by frontline block officials, largely driven by corrupt local intermediaries. 
+Rohan Sharma, a young IAS officer of the 2024 batch, has been recently posted as Sub-Divisional Magistrate in a rapidly expanding peri-urban district witnessing massive infrastructure expansion and real estate booms. During a routine field inspection of a major land acquisition drive for a proposed industrial corridor, Rohan discovers alarming procedural violations and systemic manipulation of land records that heavily favour a syndicate of influential private builders at the cost of vulnerable tribal landowners. 
 
-When Rajesh prepares to submit a factual adverse performance report to the state secretariat, he is summoned by the ruling party legislator of the region who implicitly threatens his career progression and urges him to upwardly massage the beneficiary data to project the scheme as a resounding success ahead of upcoming state elections. Simultaneously, the state principal secretary calls privately, advising Rajesh to avoid unnecessary administrative turbulence that could embarrass the department publicly, hinting that compliance would ensure a lucrative posting in the capital.
+When Rohan initiates informal inquiries to verify the records, he is subtly warned by his immediate superior, a senior bureaucrat, to drop the matter, accompanied by indirect phone calls from influential local politicians reminding him of the career costs of disrupting high-profile development projects. Rohan finds himself trapped between his legal mandate to protect the vulnerable, his duty of organizational compliance, and the severe professional repercussions of challenging an entrenched nexus of power.
 
-The integrity of the public welfare delivery system, the survival and nutritional security of vulnerable tribal populations, the morale of honest subordinate field staff, and Rajesh's personal career security hang in a delicate balance, with both acquiescence and immediate confrontation carrying severe personal and institutional fallout.
+The decision affects vulnerable landowners losing their ancestral livelihoods, the credibility of the district administration, the private builders seeking quick profits, and Rohan's own career and personal integrity.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
-(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
+
+(b) What are the options available to Rohan Sharma? Evaluate each option with its merits and demerits. (100 words)
+
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
