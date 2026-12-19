@@ -1,37 +1,38 @@
-Date: 18 Dec 2026
+Date: 19 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Social Movements and Civil Society in India
+GS-1 SOCIETY: Education: Access, Equity, Quality and NEP 2020
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how contemporary civil society initiatives in India have evolved from rights-based agitations into crucial partners in grassroots policy formulation and service delivery. What are the systemic bottlenecks that hinder their effective collaboration with the state machinery?
+Examine how the rapid proliferation of edtech platforms and commercial coaching culture has transformed the foundational purpose of education from a public good into a market-driven commodity. Analyse its implications for educational equity and the quality of foundational learning in rural India.
 
 Q2. (10 Marks | 150 words)
-Critically evaluate the structural transformation of environmental and tribal movements in the post-globalisation era, highlighting how they negotiate the dichotomy between ecological conservation and developmental aspirations.
+What do you understand by the transition from rote memorization to competency-based learning envisaged under the National Education Policy 2020? Discuss the structural and pedagogical challenges involved in implementing this paradigm shift across resource-constrained state-run school systems.
 
 Q3. (15 Marks | 250 words)
-Discuss the multi-dimensional socioeconomic and political drivers underlying left-wing extremism in central India while analysing the paradigm shift in the state response from a purely security-centric approach to integrated development-driven governance.
+Discuss the multi-dimensional barriers that continue to perpetuate high dropout rates among adolescent girls and students from marginalized social strata in India despite various state interventions. In this context, evaluate the role of inclusive pedagogy, targeted financial incentives, and community engagement in transforming schools into safe and empowering spaces for upward social mobility.
 
 ========================================
-GS-4 ETHICS: Conflict of Interest, Whistleblowing and Ethical Governance
+GS-4 ETHICS: Corruption: Causes, Effects, Prevention and Ethics
 ========================================
 
 Q4. (10 Marks | 150 words)
-How does the phenomenon of the revolving door create institutional conflict of interest in regulatory governance? Explain with suitable arguments how such practices erode public trust in autonomous public bodies.
+What do you understand by systemic ethical erosion within public institutions, and why do upright individuals sometimes find themselves gradually compromising their core values under organizational and cultural pressures? Explain with reference to the psychological and structural dynamics of administrative environments.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dilemma faced by a public servant caught between organizational loyalty and the moral imperative of whistleblowing when encountering institutional corruption. How can statutory frameworks better protect such individuals from professional victimization?
+Examine the ethical dilemmas a public administrator faces when discretionary powers are curtailed by rigid technological surveillance and algorithmic governance. How does this tension impact administrative efficiency, human empathy in service delivery, and the exercise of administrative discretion in complex socio-economic contexts?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
-Rohan Sharma, a young IAS officer of the 2024 batch, has been recently posted as Sub-Divisional Magistrate in a rapidly expanding peri-urban district witnessing massive infrastructure expansion and real estate booms. During a routine field inspection of a major land acquisition drive for a proposed industrial corridor, Rohan discovers alarming procedural violations and systemic manipulation of land records that heavily favour a syndicate of influential private builders at the cost of vulnerable tribal landowners. 
 
-When Rohan initiates informal inquiries to verify the records, he is subtly warned by his immediate superior, a senior bureaucrat, to drop the matter, accompanied by indirect phone calls from influential local politicians reminding him of the career costs of disrupting high-profile development projects. Rohan finds himself trapped between his legal mandate to protect the vulnerable, his duty of organizational compliance, and the severe professional repercussions of challenging an entrenched nexus of power.
+Rakesh Sharma is a senior Indian Administrative Service officer serving as the District Collector and Chairperson of the District Disaster Management Authority in a flood-prone district of eastern India. Following incessant monsoon rains, the district has witnessed unprecedented riverine floods that have inundated dozens of villages, displaced over one hundred thousand families, and severely damaged vital public infrastructure. The state government has rapidly disbursed a substantial emergency relief fund for immediate rescue, distribution of dry rations, medical camps, and temporary shelter construction.
 
-The decision affects vulnerable landowners losing their ancestral livelihoods, the credibility of the district administration, the private builders seeking quick profits, and Rohan's own career and personal integrity.
+With resources stretched thin and logistics paralyzed due to washed-out bridges, Rakesh receives an urgent informal directive from a powerful state cabinet minister instructing him to divert thirty percent of the relief funds to a select list of private contractors associated with the ruling party to rebuild non-essential community assets in politically sensitive constituencies. Simultaneously, local relief camps are reporting acute shortages of life-saving medicines and infant food, and local youth leaders are threatening violent protests if the distribution is delayed further. Rakesh realizes that complying with the minister will starve genuine victims of urgent succor, while refusing will invite immediate administrative transfer, departmental inquiries, and career stagnation.
+
+The primary stakeholders involved include the distressed flood victims whose survival depends on immediate aid, the political leadership pursuing partisan interests, subordinate officials caught between legal mandates and fear of political backlash, and the civil service institution whose integrity is on trial. Both immediate compliance and outright defiance carry severe institutional and human costs.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Rohan Sharma? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Rakesh Sharma? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
