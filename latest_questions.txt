@@ -1,38 +1,37 @@
-Date: 19 Dec 2026
+Date: 20 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Education: Access, Equity, Quality and NEP 2020
+GS-1 SOCIETY: Health: Public Health System and Social Determinants
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the rapid proliferation of edtech platforms and commercial coaching culture has transformed the foundational purpose of education from a public good into a market-driven commodity. Analyse its implications for educational equity and the quality of foundational learning in rural India.
+Examine how entrenched social determinants such as structural caste inequalities and gender hierarchies continue to dictate health-seeking behavior and nutritional outcomes in contemporary rural India. Discuss why traditional biomedical interventions alone remain insufficient without addressing these root social vulnerabilities.
 
 Q2. (10 Marks | 150 words)
-What do you understand by the transition from rote memorization to competency-based learning envisaged under the National Education Policy 2020? Discuss the structural and pedagogical challenges involved in implementing this paradigm shift across resource-constrained state-run school systems.
+How far has the Ayushman Bharat architecture successfully bridged the catastrophic out-of-pocket expenditure gap for marginalized communities, and what structural bottlenecks persist in translating insurance coverage into genuine universal health security?
 
 Q3. (15 Marks | 250 words)
-Discuss the multi-dimensional barriers that continue to perpetuate high dropout rates among adolescent girls and students from marginalized social strata in India despite various state interventions. In this context, evaluate the role of inclusive pedagogy, targeted financial incentives, and community engagement in transforming schools into safe and empowering spaces for upward social mobility.
+Analyse the multi-dimensional crisis of adolescent mental health and chronic malnutrition as captured by recent health surveys. In this context, evaluate the effectiveness of intersectional policy frameworks that combine food security with psychological support systems, and suggest measures to overcome the systemic urban-rural healthcare infrastructure divide.
 
 ========================================
-GS-4 ETHICS: Corruption: Causes, Effects, Prevention and Ethics
+GS-4 ETHICS: Corporate Governance and Business Ethics
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by systemic ethical erosion within public institutions, and why do upright individuals sometimes find themselves gradually compromising their core values under organizational and cultural pressures? Explain with reference to the psychological and structural dynamics of administrative environments.
+What do you understand by the shift from a shareholder-primacy model to a stakeholder-centric model of corporate governance, and how does this transition redefine fiduciary duty and ethical responsibility toward society?
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dilemmas a public administrator faces when discretionary powers are curtailed by rigid technological surveillance and algorithmic governance. How does this tension impact administrative efficiency, human empathy in service delivery, and the exercise of administrative discretion in complex socio-economic contexts?
+Examine the ethical dimensions of greenwashing and deceptive corporate marketing in the context of consumer rights and environmental accountability. How can regulatory frameworks balance corporate freedom of commercial expression with absolute ecological truthfulness?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
+Alok Verma is a newly appointed Regional Officer in the State Pollution Control Board posted in a heavy industrial district known for chemical manufacturing and heavy metallurgical processing. The region houses several large manufacturing units that are major employers and significant contributors to local economic activity and state revenue.
 
-Rakesh Sharma is a senior Indian Administrative Service officer serving as the District Collector and Chairperson of the District Disaster Management Authority in a flood-prone district of eastern India. Following incessant monsoon rains, the district has witnessed unprecedented riverine floods that have inundated dozens of villages, displaced over one hundred thousand families, and severely damaged vital public infrastructure. The state government has rapidly disbursed a substantial emergency relief fund for immediate rescue, distribution of dry rations, medical camps, and temporary shelter construction.
+During a routine unannounced midnight inspection of a leading chemical plant owned by an influential business conglomerate, Alok discovers that the facility has been bypassing its effluent treatment plants and illegally discharging toxic heavy metals into a nearby river system that serves as the primary irrigation and drinking water source for surrounding agrarian communities. The plant manager approaches him the next morning, subtly offering lucrative post-retirement consultancy assignments and hinting at the severe displeasure of senior political bosses who rely heavily on corporate funding from this industry for upcoming district development projects.
 
-With resources stretched thin and logistics paralyzed due to washed-out bridges, Rakesh receives an urgent informal directive from a powerful state cabinet minister instructing him to divert thirty percent of the relief funds to a select list of private contractors associated with the ruling party to rebuild non-essential community assets in politically sensitive constituencies. Simultaneously, local relief camps are reporting acute shortages of life-saving medicines and infant food, and local youth leaders are threatening violent protests if the distribution is delayed further. Rakesh realizes that complying with the minister will starve genuine victims of urgent succor, while refusing will invite immediate administrative transfer, departmental inquiries, and career stagnation.
-
-The primary stakeholders involved include the distressed flood victims whose survival depends on immediate aid, the political leadership pursuing partisan interests, subordinate officials caught between legal mandates and fear of political backlash, and the civil service institution whose integrity is on trial. Both immediate compliance and outright defiance carry severe institutional and human costs.
+Alok faces an intense moral dilemma where enforcing environmental laws strictly could result in immediate plant shutdown, massive job losses, and political retribution, while ignoring the violations would inflict irreversible ecological damage and silent suffering on thousands of vulnerable rural citizens.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Rakesh Sharma? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Alok Verma? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
