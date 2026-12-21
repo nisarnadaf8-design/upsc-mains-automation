@@ -1,34 +1,34 @@
-Date: 20 Dec 2026
+Date: 21 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Health: Public Health System and Social Determinants
+GS-1 SOCIETY: Tribal Communities: Issues, Rights and Constitutional Safeguards
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how entrenched social determinants such as structural caste inequalities and gender hierarchies continue to dictate health-seeking behavior and nutritional outcomes in contemporary rural India. Discuss why traditional biomedical interventions alone remain insufficient without addressing these root social vulnerabilities.
+Examine how the operational ambiguities in the implementation of the Forest Rights Act have created governance friction between local tribal communities and state forest administrations. Discuss how reconciling biodiversity conservation with community forest resource rights remains a critical policy challenge.
 
 Q2. (10 Marks | 150 words)
-How far has the Ayushman Bharat architecture successfully bridged the catastrophic out-of-pocket expenditure gap for marginalized communities, and what structural bottlenecks persist in translating insurance coverage into genuine universal health security?
+Critically evaluate the adequacy of the Fifth and Sixth Schedule mechanisms in shielding indigenous populations from the socio-cultural disruptions caused by rapid industrial encroachment and resource extraction. What institutional reforms are needed to make tribal self-governance frameworks more resilient?
 
 Q3. (15 Marks | 250 words)
-Analyse the multi-dimensional crisis of adolescent mental health and chronic malnutrition as captured by recent health surveys. In this context, evaluate the effectiveness of intersectional policy frameworks that combine food security with psychological support systems, and suggest measures to overcome the systemic urban-rural healthcare infrastructure divide.
+Analyse the multi-dimensional impact of large-scale infrastructure and mining-induced displacement on the demographic integrity, livelihood security, and traditional knowledge systems of vulnerable tribal groups. Discuss the structural bottlenecks in rehabilitation policies and suggest measures to ensure meaningful prior informed consent and socio-economic integration for displaced indigenous populations.
 
 ========================================
-GS-4 ETHICS: Corporate Governance and Business Ethics
+GS-4 ETHICS: Ethics in Public and Private Relationships
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by the shift from a shareholder-primacy model to a stakeholder-centric model of corporate governance, and how does this transition redefine fiduciary duty and ethical responsibility toward society?
+What do you understand by the ethics of confidentiality and the duty of loyalty in public administration? Examine how a civil servant can navigate the moral tension between institutional discretion and the democratic right to transparency without compromising official integrity.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dimensions of greenwashing and deceptive corporate marketing in the context of consumer rights and environmental accountability. How can regulatory frameworks balance corporate freedom of commercial expression with absolute ecological truthfulness?
+How should a public servant balance deeply ingrained familial obligations and social loyalties with the impersonal demands of merit-based administrative decision-making? Explain the psychological and ethical challenges involved in resisting nepotism and informal patronage networks.
 
 Q6. (20 Marks | 300 words) — CASE STUDY
-Alok Verma is a newly appointed Regional Officer in the State Pollution Control Board posted in a heavy industrial district known for chemical manufacturing and heavy metallurgical processing. The region houses several large manufacturing units that are major employers and significant contributors to local economic activity and state revenue.
+Alok Verma, a conscientious Joint Director in the Department of Rural Development, recently uncovered a multi-crore financial fraud involving the systematic diversion of welfare funds meant for marginalized rural districts. Despite internal threats, Alok officially reported the embezzlement to the central vigilance cell, initiating a high-level inquiry that implicated senior bureaucrats and politically influential contractors.
 
-During a routine unannounced midnight inspection of a leading chemical plant owned by an influential business conglomerate, Alok discovers that the facility has been bypassing its effluent treatment plants and illegally discharging toxic heavy metals into a nearby river system that serves as the primary irrigation and drinking water source for surrounding agrarian communities. The plant manager approaches him the next morning, subtly offering lucrative post-retirement consultancy assignments and hinting at the severe displeasure of senior political bosses who rely heavily on corporate funding from this industry for upcoming district development projects.
+Immediately following the report, Alok faced severe whistleblower retaliation, including a sudden administrative transfer to a non-functional remote desk, departmental harassment, malicious media leaks questioning his integrity, and subtle warnings directed at his family's safety from powerful vested interests. His immediate superiors have advised him to drop the pursuit for the sake of institutional peace and career survival, while his family is under immense psychological distress demanding that he prioritize their security over public crusades.
 
-Alok faces an intense moral dilemma where enforcing environmental laws strictly could result in immediate plant shutdown, massive job losses, and political retribution, while ignoring the violations would inflict irreversible ecological damage and silent suffering on thousands of vulnerable rural citizens.
+The principal stakeholders include Alok and his family, the corrupt syndicate within the administration, the vulnerable rural citizens denied their entitlements, and the integrity of the public service institution. Both fighting back and caving in carry profound personal, professional, and systemic consequences.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
