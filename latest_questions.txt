@@ -1,35 +1,35 @@
-Date: 22 Dec 2026
+Date: 23 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Minority Issues, Secularism and Social Harmony
+GS-1 SOCIETY: Child Labour, Bonded Labour and Human Trafficking
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the constitutional guarantees provided under Articles 29 and 30 balance the preservation of distinct cultural identities of linguistic minorities with the overarching goal of national integration in contemporary India.
+Examine how the evolution of informal gig economies and hidden digital sweatshops has complicated the enforcement of child labour laws in urban India. Discuss the structural inadequacies in the current legal framework that fail to protect minors engaged in non-traditional home-based production units.
 
 Q2. (10 Marks | 150 words)
-Discuss the sociological implications of the ongoing legal and social debates surrounding religious conversions, analyzing the tension between individual freedom of conscience and allegations of coercive proselytization.
+How does inter-state debt bondage persist in high-intensity agrarian and brick-kiln sectors despite the stringent provisions of the Bonded Labour System Abolition Act? Analyse the socio-economic vulnerabilities that trap marginalized communities in perpetual cycles of modern slavery.
 
 Q3. (15 Marks | 250 words)
-Critically analyze the socio-legal discourse surrounding a Uniform Civil Code in India, exploring how it intersects with the protection of minority personal laws, the imperatives of gender justice, and the foundational principles of Indian secularism. Illustrate your answer with suitable constitutional examples.
+Human trafficking in India has increasingly transformed from simple physical abduction to sophisticated cyber-assisted recruitment networks targeting vulnerable rural youth. Critically analyse the efficacy of existing multi-agency institutional mechanisms in addressing the gendered dimensions and transnational routes of human trafficking. Evaluate the role of community-level vigilance and sustainable livelihood interventions in long-term rehabilitation.
 
 ========================================
-GS-4 ETHICS: Social Influence, Persuasion and Moral Development
+GS-4 ETHICS: Human Values: Lessons from Lives, Literature and History
 ========================================
 
 Q4. (10 Marks | 150 words)
-How does Kohlberg's post-conventional stage of moral development guide civil servants in navigating ambiguous policy directives and upholding constitutional morality over institutional conformity? Explain with relevant administrative examples.
+What do you understand by moral courage in public governance, and how does the study of historical moral exemplars from the Indian freedom struggle help insulate civil servants from institutional conformism? Explain with suitable examples.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical boundaries between legitimate administrative persuasion and coercive manipulation when executing contentious social welfare or developmental policies at the grassroots level. What core virtues must a bureaucrat cultivate to maintain this distinction?
+Examine the role of literature, art, and poetry in cultivating deep empathy and emotional intelligence among civil servants. How does an appreciation of human suffering through narrative arts prevent administrative apathy during policy implementation?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Alok Verma, a young and upright Indian Administrative Service officer, is recently posted as the District Collector of a mineral-rich, forested tribal district known for its fragile ecology and rich indigenous heritage. The central government has designated a strategic national green energy corridor project that requires the acquisition of community-held ancestral lands and sacred groves belonging to the local indigenous population. This multi-billion dollar national infrastructure project is touted as vital for reducing the country's carbon footprint and achieving energy independence, promising thousands of jobs and rapid regional industrialization.
+Alok Verma, a 2015-batch IAS officer, is currently posted as the District Magistrate of a politically sensitive district gearing up for crucial local body elections. The ruling political party is desperate to showcase high developmental indices and youth employment figures to secure a favourable electoral outcome.
 
-The ethical dilemma arises when Alok realizes that while the project has been cleared at the macro level through standard bureaucratic clearances, the free, prior, and informed consent of the local community, as mandated by domestic laws and international conventions, was deeply flawed and bypassed genuine community consultation. The local tribal councils have launched a peaceful yet resolute blockade, threatening mass agitation if construction begins, citing a direct threat to their cultural survival, livelihood, and existential identity. Meanwhile, the state government and the Ministry of New and Renewable Energy are mounting immense pressure on Alok to use administrative and police machinery to clear the site immediately, warning him that delays will result in severe punitive transfers and derailment of a prestige national mission.
+A few days before the model code of conduct comes into force, the district skill development department receives massive pressure from a powerful state cabinet minister and the ruling party district president to issue over ten thousand skill training completion and job placement certificates. Alok Verma discovers through a discreet verification process that the beneficiaries exist only on paper, the training centres were never operational, and issuing these certificates would fraudulently release crores of rupees in government subsidies directly to shell entities backed by political patrons. 
 
-The stakeholders directly impacted include the marginalized indigenous population facing displacement and cultural erosion, the national economy and energy security planners, the corporate entities invested in the project, and the district administration caught in the crossfire of development imperatives and constitutional rights. Both forceful eviction and indefinite delay carry heavy human, political, and systemic costs.
+When Alok Verma attempts to flag the irregularities through official channels, his immediate departmental superior subtly hints that career progression depends on political alignment, and that non-compliance could invite premature transfer and fabricated vigilance inquiries, while local media channels are already spinning stories portraying him as anti-development.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
