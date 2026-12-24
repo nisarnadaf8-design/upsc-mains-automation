@@ -1,38 +1,38 @@
-Date: 23 Dec 2026
+Date: 24 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Child Labour, Bonded Labour and Human Trafficking
+GS-1 SOCIETY: Social Capital, NGOs and Voluntary Sector
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the evolution of informal gig economies and hidden digital sweatshops has complicated the enforcement of child labour laws in urban India. Discuss the structural inadequacies in the current legal framework that fail to protect minors engaged in non-traditional home-based production units.
+Examine how the erosion of bridging social capital in rapidly expanding urban agglomerations affects the civic engagement and disaster resilience of local communities. How can institutional frameworks rebuild trust in fragmented metropolitan neighborhoods?
 
 Q2. (10 Marks | 150 words)
-How does inter-state debt bondage persist in high-intensity agrarian and brick-kiln sectors despite the stringent provisions of the Bonded Labour System Abolition Act? Analyse the socio-economic vulnerabilities that trap marginalized communities in perpetual cycles of modern slavery.
+Discuss the changing paradigm of the voluntary sector in India, where the shift from rights-based advocacy to service delivery models has altered the relationship between grassroots civil society and the state.
 
 Q3. (15 Marks | 250 words)
-Human trafficking in India has increasingly transformed from simple physical abduction to sophisticated cyber-assisted recruitment networks targeting vulnerable rural youth. Critically analyse the efficacy of existing multi-agency institutional mechanisms in addressing the gendered dimensions and transnational routes of human trafficking. Evaluate the role of community-level vigilance and sustainable livelihood interventions in long-term rehabilitation.
+Critically analyse the socio-economic and legal implications of recent regulatory tightening on the non-governmental sector. In this context, evaluate how civil society organizations can balance financial compliance with administrative autonomy to sustain community-level welfare initiatives.
 
 ========================================
-GS-4 ETHICS: Human Values: Lessons from Lives, Literature and History
+GS-4 ETHICS: Ethical Concerns in International Relations and Global Issues
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by moral courage in public governance, and how does the study of historical moral exemplars from the Indian freedom struggle help insulate civil servants from institutional conformism? Explain with suitable examples.
+What do you understand by climate justice in the framework of global environmental governance? Examine how historical emissions create an ethical burden for developed nations when setting carbon mitigation targets for developing economies.
 
 Q5. (10 Marks | 150 words)
-Examine the role of literature, art, and poetry in cultivating deep empathy and emotional intelligence among civil servants. How does an appreciation of human suffering through narrative arts prevent administrative apathy during policy implementation?
+Examine the ethical dilemmas inherent in the imposition of broad economic sanctions by powerful states. How do these measures conflict with the moral imperative of protecting vulnerable populations from humanitarian distress?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Alok Verma, a 2015-batch IAS officer, is currently posted as the District Magistrate of a politically sensitive district gearing up for crucial local body elections. The ruling political party is desperate to showcase high developmental indices and youth employment figures to secure a favourable electoral outcome.
+Rajesh Kumar is a senior IAS officer serving as the Joint Secretary in the Ministry of Defence, New Delhi. He is responsible for managing inter-departmental communications regarding strategic defence procurement contracts and infrastructure clearances along international borders.
 
-A few days before the model code of conduct comes into force, the district skill development department receives massive pressure from a powerful state cabinet minister and the ruling party district president to issue over ten thousand skill training completion and job placement certificates. Alok Verma discovers through a discreet verification process that the beneficiaries exist only on paper, the training centres were never operational, and issuing these certificates would fraudulently release crores of rupees in government subsidies directly to shell entities backed by political patrons. 
+An RTI applicant has filed a comprehensive request seeking detailed file notings, third-party vendor assessments, and safety audit reports of a major logistics corridor project near a sensitive border region. The superior officers direct Rajesh to withhold critical parts of the file by invoking Section 8(1)(a) of the RTI Act, citing national security, while political aides informally suggest delaying the response indefinitely to avoid public embarrassment over administrative delays. However, Rajesh realizes that a blanket denial violates the spirit of proactive transparency and could conceal bureaucratic negligence that directly compromises the lives of soldiers and border communities.
 
-When Alok Verma attempts to flag the irregularities through official channels, his immediate departmental superior subtly hints that career progression depends on political alignment, and that non-compliance could invite premature transfer and fabricated vigilance inquiries, while local media channels are already spinning stories portraying him as anti-development.
+The decision affects the RTI applicant's right to information, national security interests, public accountability of defence expenditure, and the organizational reputation of the ministry. Both outright disclosure and unjustified secrecy carry severe legal, professional, and ethical ramifications for Rajesh.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Alok Verma? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
