@@ -1,38 +1,38 @@
-Date: 24 Dec 2026
+Date: 25 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Social Capital, NGOs and Voluntary Sector
+GS-1 SOCIETY: Media, Social Media and Their Role in Society
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how the erosion of bridging social capital in rapidly expanding urban agglomerations affects the civic engagement and disaster resilience of local communities. How can institutional frameworks rebuild trust in fragmented metropolitan neighborhoods?
+Examine how algorithm-driven content curation on modern digital platforms has altered the foundational role of the media as an unbiased informer into an architect of ideological silos. How does this shift impact democratic deliberation and social trust in contemporary India?
 
 Q2. (10 Marks | 150 words)
-Discuss the changing paradigm of the voluntary sector in India, where the shift from rights-based advocacy to service delivery models has altered the relationship between grassroots civil society and the state.
+Critically discuss the socio-cultural implications of hyper-local digital journalism in bridging the information gap for rural populations. Does this democratization of news creation effectively counter mainstream media biases, or does it introduce new vulnerabilities regarding unverified reporting?
 
 Q3. (15 Marks | 250 words)
-Critically analyse the socio-economic and legal implications of recent regulatory tightening on the non-governmental sector. In this context, evaluate how civil society organizations can balance financial compliance with administrative autonomy to sustain community-level welfare initiatives.
+Analyse the multi-dimensional challenges posed by deepfake technology and generative artificial intelligence on social cohesion, gender safety, and electoral integrity in India. Discuss the adequacy of current regulatory frameworks in balancing individual free expression with the protection of public order.
 
 ========================================
-GS-4 ETHICS: Ethical Concerns in International Relations and Global Issues
+GS-4 ETHICS: Case Studies: Disaster, Corruption, Political Pressure and Dilemmas
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by climate justice in the framework of global environmental governance? Examine how historical emissions create an ethical burden for developed nations when setting carbon mitigation targets for developing economies.
+What do you understand by the concept of institutional moral courage in civil services? Explain how a bureaucrat can maintain professional integrity and objective decision-making when faced with intense systemic pressure from entrenched power structures.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dilemmas inherent in the imposition of broad economic sanctions by powerful states. How do these measures conflict with the moral imperative of protecting vulnerable populations from humanitarian distress?
+Examine the ethical dilemmas a public servant faces when caught between the legal obligation of maintaining administrative confidentiality and the public demand for transparency in matters concerning socio-economic vulnerabilities. How should a civil servant reconcile these competing duties?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Rajesh Kumar is a senior IAS officer serving as the Joint Secretary in the Ministry of Defence, New Delhi. He is responsible for managing inter-departmental communications regarding strategic defence procurement contracts and infrastructure clearances along international borders.
+Rajesh Sharma is posted as the District Collector of an industrial district known for its textile manufacturing units. During an unannounced midnight inspection of a sprawling industrial estate to check compliance with environmental norms, his team uncovers a locked godown operating inside a major manufacturing plant. Inside, dozens of minor children, some barely ten years old, are found working under hazardous conditions, locked in from outside to prevent escape during shift hours.
 
-An RTI applicant has filed a comprehensive request seeking detailed file notings, third-party vendor assessments, and safety audit reports of a major logistics corridor project near a sensitive border region. The superior officers direct Rajesh to withhold critical parts of the file by invoking Section 8(1)(a) of the RTI Act, citing national security, while political aides informally suggest delaying the response indefinitely to avoid public embarrassment over administrative delays. However, Rajesh realizes that a blanket denial violates the spirit of proactive transparency and could conceal bureaucratic negligence that directly compromises the lives of soldiers and border communities.
+Preliminary enquiries and employee statements reveal that the factory is owned by a prominent ruling-party MLA who holds significant political clout in the region and exercises considerable influence over bureaucratic postings and departmental budgets. Within hours of the raid, Rajesh receives an urgent phone call from a senior bureaucrat advising him to handle the matter discreetly and not escalate the written report, citing potential law and order disruptions and political instability in the district. Simultaneously, local media outlets get a whiff of the operation and begin pressing the administration for a detailed briefing, while child rights activists demand immediate and public penal action.
 
-The decision affects the RTI applicant's right to information, national security interests, public accountability of defence expenditure, and the organizational reputation of the ministry. Both outright disclosure and unjustified secrecy carry severe legal, professional, and ethical ramifications for Rajesh.
+The vulnerable minor labourers require urgent rescue, rehabilitation, and medical care, but pursuing legal action against the powerful politician threatens Rajesh's career progression, family safety, and institutional stability. Conversely, suppressing the matter would be a gross betrayal of constitutional duties, statutory laws, and human conscience.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Rajesh Kumar? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Rajesh Sharma? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
