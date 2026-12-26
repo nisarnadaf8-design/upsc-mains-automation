@@ -1,38 +1,38 @@
-Date: 25 Dec 2026
+Date: 26 Dec 2026
 
 ========================================
-GS-1 SOCIETY: Media, Social Media and Their Role in Society
+GS-1 SOCIETY: Indian Society: Diversity, Caste and Social Stratification
 ========================================
 
 Q1. (10 Marks | 150 words)
-Examine how algorithm-driven content curation on modern digital platforms has altered the foundational role of the media as an unbiased informer into an architect of ideological silos. How does this shift impact democratic deliberation and social trust in contemporary India?
+Examine how the transformation of caste from a traditional system of ritual hierarchy into a competitive instrument of political mobilisation has altered grassroots power equations in contemporary rural India. Analyse whether this shift has strengthened democratic participation or reinforced sub-caste divisions.
 
 Q2. (10 Marks | 150 words)
-Critically discuss the socio-cultural implications of hyper-local digital journalism in bridging the information gap for rural populations. Does this democratization of news creation effectively counter mainstream media biases, or does it introduce new vulnerabilities regarding unverified reporting?
+How has the adoption of westernised markers of status and lifestyle interacted with the classical process of sanskritisation among upwardly mobile agrarian communities? Discuss with reference to the changing nature of cultural identity and social prestige in urbanizing peripheries.
 
 Q3. (15 Marks | 250 words)
-Analyse the multi-dimensional challenges posed by deepfake technology and generative artificial intelligence on social cohesion, gender safety, and electoral integrity in India. Discuss the adequacy of current regulatory frameworks in balancing individual free expression with the protection of public order.
+Critically analyse the intersection of caste, class, and gender in defining the vulnerabilities of women in the unorganised labour market. Discuss how structural barriers embedded in institutional frameworks continue to impede genuine social mobility despite the expansion of welfare architectures.
 
 ========================================
-GS-4 ETHICS: Case Studies: Disaster, Corruption, Political Pressure and Dilemmas
+GS-4 ETHICS: Ethics and Human Interface: Determinants of Ethical Behaviour
 ========================================
 
 Q4. (10 Marks | 150 words)
-What do you understand by the concept of institutional moral courage in civil services? Explain how a bureaucrat can maintain professional integrity and objective decision-making when faced with intense systemic pressure from entrenched power structures.
+What do you understand by the friction between conformity to established social norms and the promptings of an individual conscience? Explain how a civil servant can maintain professional integrity when deeply ingrained cultural traditions run counter to constitutional morality.
 
 Q5. (10 Marks | 150 words)
-Examine the ethical dilemmas a public servant faces when caught between the legal obligation of maintaining administrative confidentiality and the public demand for transparency in matters concerning socio-economic vulnerabilities. How should a civil servant reconcile these competing duties?
+Examine the relevance of the ethics of care framework, as proposed by Carol Gilligan, in transforming the delivery of social welfare services by public administrators. How does it complement rule-based governance by introducing empathy and relational accountability?
 
 Q6. (20 Marks | 300 words) — CASE STUDY
 
-Rajesh Sharma is posted as the District Collector of an industrial district known for its textile manufacturing units. During an unannounced midnight inspection of a sprawling industrial estate to check compliance with environmental norms, his team uncovers a locked godown operating inside a major manufacturing plant. Inside, dozens of minor children, some barely ten years old, are found working under hazardous conditions, locked in from outside to prevent escape during shift hours.
+Alok Ranjan is posted as the Municipal Commissioner of a rapidly expanding district headquarters known for its heavy industrial activity and real estate boom. The municipal corporation is currently executing a massive urban beautification and anti-encroachment drive along a prime commercial corridor.
 
-Preliminary enquiries and employee statements reveal that the factory is owned by a prominent ruling-party MLA who holds significant political clout in the region and exercises considerable influence over bureaucratic postings and departmental budgets. Within hours of the raid, Rajesh receives an urgent phone call from a senior bureaucrat advising him to handle the matter discreetly and not escalate the written report, citing potential law and order disruptions and political instability in the district. Simultaneously, local media outlets get a whiff of the operation and begin pressing the administration for a detailed briefing, while child rights activists demand immediate and public penal action.
+The crisis hits when a multi-storeyed commercial plaza belonging to a powerful ruling party legislator, R.K. Singh, is identified as a major encroachment blocking a vital drainage channel. The legislator openly threatens Alok with transfer and administrative harassment, while the state urban development minister subtly hints over phone that the administration should adopt a pragmatic and flexible approach to avoid political fallout during election season.
 
-The vulnerable minor labourers require urgent rescue, rehabilitation, and medical care, but pursuing legal action against the powerful politician threatens Rajesh's career progression, family safety, and institutional stability. Conversely, suppressing the matter would be a gross betrayal of constitutional duties, statutory laws, and human conscience.
+Alok finds himself caught between the strict mandate of the municipal act, public expectation of impartial governance, and intense back-channel pressure from his superiors who advise him to buy time by stalling the demolition.
 
 (a) Identify and discuss the ethical issues involved in this case. (50 words)
 
-(b) What are the options available to Rajesh Sharma? Evaluate each option with its merits and demerits. (100 words)
+(b) What are the options available to Alok Ranjan? Evaluate each option with its merits and demerits. (100 words)
 
 (c) What course of action would you recommend and why? How would you handle the pressures involved? (150 words)
